@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Combined stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navbar (unchanged content) -->
+  <header class="topbar" id="topbar" role="banner" aria-label="Main header">
+    <div class="brand" aria-hidden="true">
+      <div class="logo"><img src="PIXABI LOGO.png" class="logo"></div>
+    </div>
+
+    <nav role="navigation" aria-label="Primary navigation">
+      <a href="#home" class="nav-link">HOME</a>
+      <a href="#aboutTab" class="nav-link">ABOUT</a>
+      <a href="#works" class="nav-link">WORKS</a>
+      <a href="#services" class="nav-link">SERVICES</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+
+    <button class="cta" aria-hidden="true" tabindex="-1"><a href="#contact" class="nav-link" style="text-decoration: none;">LET'S TALK</a></button>
+  </header>
+
+  <!-- Fixed vertical left phone & scroll -->
+  <div class="vertical-left" aria-hidden="true">
+    <div class="phone-vertical">+91 9345602189</div>
+    <div class="vl-line" aria-hidden="true"></div>
+    <div class="scroll-text" style="writing-mode:vertical-rl; transform:rotate(180deg); font-weight:800; color:var(--accent-2); letter-spacing:2px;">SCROLL DOWN</div>
+  </div>
+
+  <!-- Fixed vertical right follow -->
+  <div class="vertical-right" aria-hidden="true">
+    <div class="follow-box">
+      <div class="follow-text">FOLLOW ME</div>
+      <div class="follow-arrow">↓</div>
+      <div class="follow-icons">
+        <a class="social-icon instagram" href="https://www.instagram.com/pixa.bi?igsh=MXA5MzNjcXBkN2lkMw==" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a class="social-icon twitter" href="https://twitter.com/ABINAYA__GOPAL" target="_blank" aria-label="Twitter">
+          <i class="fab fa-twitter" aria-hidden="true"></i>
+        </a>
+        <a class="social-icon linkedin" href="https://www.linkedin.com/in/abinaya-g-aa1559258/" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content (HOME) -->
+  <main id="home" class="container" role="main">
+    <section class="left">
+      <div class="availability" id="avail">
+        <div>CURRENTLY AVAILABLE FOR FREELANCE WORLD WIDE</div>
+        <svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14"></path>
+          <path d="M12 5l7 7-7 7"></path>
+        </svg>
+      </div>
+
+      <div class="divider" id="div1"></div>
+
+      <h1 class="big-title" id="title">CREATIVE FULLSTACK<br>DEVELOPER</h1>
+
+      <div class="project-cta">
+        <div class="sub-cta" id="sub">Have a project in mind ?</div>
+
+        <div class="work-cta glow" id="workBtn" tabindex="0" role="button" aria-pressed="false" aria-label="Let's work">
+          <div style="font-size:22px">LET'S WORK</div>
+          <div class="arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14"></path>
+              <path d="M12 5l7 7-7 7"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="profile-card" id="profileCard">
+        <img src="ABI PROFILE PIC.jpeg" alt="Profile placeholder">
+      </div>
+    </aside>
+  </main>
+
+  <!-- ABOUT SECTION -->
+  <section id="aboutTab" class="about-section" aria-labelledby="aboutHeading" style="padding:40px 60px 80px;">
+    <div class="about-inner" style="max-width:1200px; margin:0 auto;">
+      <h2 id="aboutHeading" class="about-title" style="text-align:center; color:var(--accent-2); font-weight:900; letter-spacing:1px; font-size:24px;">ABOUT</h2>
+
+      <p class="about-desc" style="text-align:center; max-width:900px; margin:18px auto 28px; color:var(--white); font-weight:600; opacity:0.95; line-height:1.6;">
+        I'm a passionate Frontend Developer focused on crafting clean, responsive, and visually compelling websites. With expertise in HTML, CSS, JavaScript, and React, I love turning design concepts into interactive digital experiences. Always learning, always building.
+      </p>
+
+      <div class="about-tabs" style="display:flex; gap:28px; justify-content:center; margin-bottom:28px;">
+        <button class="tab-btn active" data-tab="about-panel">ABOUT</button>
+        <button class="tab-btn" data-tab="education-panel">EDUCATION</button>
+        <button class="tab-btn" data-tab="skill-panel">SKILL</button>
+      </div>
+
+      <div class="about-card" style="background:#0b1118; padding:26px; border-radius:6px; box-shadow: 0 10px 30px rgba(0,0,0,0.6);">
+        <div id="about-panel" class="tab-panel active-panel">
+          <div style="display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap;">
+            <div style="flex:0 0 300px; max-width:300px;">
+              <img src="SKILL IMAGE.jpeg" alt="about" style="width:100%; border-radius:18px;">
+            </div>
+            <div style="flex:1; min-width:320px;">
+              <p style="color:rgba(255,255,255,0.95); font-weight:700; line-height:1.6;">
+                Personal details are basic pieces of information that describe who you are. These are often used in portfolios, resumes, or online profiles to give a quick overview of your identity and background.
+              </p>
+              <div style="display:flex; gap:18px; flex-wrap:wrap; margin-top:22px;">
+                <div class="info-pill">
+                  <div class="pill-title">EMAIL</div>
+                  <div class="pill-body">abinayagopal8@gamil.com</div>
+                </div>
+                <div class="info-pill">
+                  <div class="pill-title">PHONE</div>
+                  <div class="pill-body">+91 9345602189</div>
+                </div>
+                <div class="info-pill">
+                  <div class="pill-title">ADDRESS</div>
+                  <div class="pill-body">Uppar Dam, Dharapuram,<br> Tirupur, Tamil Nadu- 638656</div>
+                </div>
+                <div class="info-pill">
+                  <div class="pill-title">DOWNLOAD CV</div>
+                  <div class="pill-body">
+                    <a id="downloadCvBtn" class="cv-btn" href="ABINAYA G RESUME.pdf" download>Download</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="education-panel" class="tab-panel" style="display:none; padding-top:18px;">
+          <div style="display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap;">
+            <div style="flex:0 0 300px; max-width:300px;">
+              <img src="SKILL IMAGE.jpeg" alt="education" style="width:100%; border-radius:18px;">
+            </div>
+            <div style="flex:1; min-width:320px;flex-direction: column; justify-content: center;">
+              <div class="edu-item"><div class="edu-year">2020</div><div class="edu-desc">SINDHU MATRIC HIGHER SECONDARY SCHOOL - <strong>88.8%</strong></div></div>
+              <div class="edu-item"><div class="edu-year">2022</div><div class="edu-desc">SINDHU MATRIC HIGHER SECONDARY SCHOOL - <strong>92.5%</strong></div></div>
+              <div class="edu-item"><div class="edu-year">2026</div><div class="edu-desc">SRI KRISHNA COLLEGE OF TECHNOLOGY - <strong>8.2/10</strong></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="skill-panel" class="tab-panel" style="display:none; padding-top:18px;">
+          <div style="display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap;">
+            <div style="flex:0 0 300px; max-width:300px;">
+              <img src="SKILL IMAGE.jpeg" alt="skills" style="width:100%; border-radius:18px;">
+            </div>
+            <div style="flex:1; min-width:320px;">
+              <div class="skills-grid">
+                <!-- skill items: same as before -->
+                 <div class="skill-item" data-name="HTML" data-percent="95">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"></div>
+                  <span class="skill-name">HTML</span>
+                </div>
+
+                <div class="skill-item" data-name="CSS" data-percent="92">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"></div>
+                  <span class="skill-name">CSS</span>
+                </div>
+
+                <div class="skill-item" data-name="JavaScript" data-percent="90">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"></div>
+                  <span class="skill-name">JavaScript</span>
+                </div>
+
+                <div class="skill-item" data-name="Figma" data-percent="84">
+                  <div class="neon-icon"><img src="figma.png" alt="Figma"></div>
+                  <span class="skill-name">Figma</span>
+                </div>
+
+                <div class="skill-item" data-name="React" data-percent="88">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"></div>
+                  <span class="skill-name">React</span>
+                </div>
+
+                <div class="skill-item" data-name="Spring Boot" data-percent="78">
+                  <div class="neon-icon"><img src="springboot.png" alt="Spring"></div>
+                  <span class="skill-name">Spring Boot</span>
+                </div>
+
+                <div class="skill-item" data-name="AWS" data-percent="70">
+                  <div class="neon-icon"><img src="AWS.png" alt="AWS"></div>
+                  <span class="skill-name">AWS</span>
+                </div>
+
+                <div class="skill-item" data-name="Python" data-percent="82">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"></div>
+                  <span class="skill-name">Python</span>
+                </div>
+
+                <div class="skill-item" data-name="Java" data-percent="80">
+                  <div class="neon-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"></div>
+                  <span class="skill-name">Java</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS SECTION -->
+  <section id="works" class="works-section" style="padding:40px 60px;">
+    <h2 class="works-title">WORKS</h2>
+
+    <div class="works-header">
+        <div class="works-left" style="padding-left: 20px; padding-right: 20px;">
+            <h3>WORKING PROCESS</h3>
+            <h3>LASTEST WORKING PROJECT</h3>
+        </div>
+
+        <div class="works-right">
+            <div class="arrow-box">
+                <button id="workPrev" class="work-arrow">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <div class="arrow-divider"></div>
+
+                <button id="workNext" class="work-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="work-slider-container" style="padding-left:40px; padding-right:40px;">
+        <div class="work-slider" id="workSlider">
+            <!-- CARD 1 -->
+            <div class="work-card">
+                <img src="TOY.png" alt="">
+                <div class="work-info">
+                    <p>
+                      A colorful toy store website created using HTML, CSS, and JavaScript. Includes categories, animations, and basic cart features.
+                      Main feature of this website is that user can search toys from their sourroundings using location access and get the toys delivered to their home within few hours.
+                    </p>
+                    <a href="#" class="more-btn">MORE →</a>
+                </div>
+            </div>
+            <!-- CARD 2 -->
+            <div class="work-card">
+                <img src="BOOK.png" alt="">
+                <div class="work-info">
+                    <p>
+                      A bookshop site feature of this website is that user can get books delivered to their home without any shipping charges.
+                      The buyer and seller can directly interact with each other through the chat system integrated into the website.
+                      For some antique books, the buyer can auction the price with the seller.
+                    </p>
+                    <a href="#" class="more-btn">MORE →</a>
+                </div>
+            </div>
+            <!-- CARD 3 -->
+            <div class="work-card">
+                <img src="FOOD.png" alt="">
+                <div class="work-info">
+                    <p>
+                      A food delivery website features include restaurant listings, menu browsing, and order tracking.
+                      The main feature of this website is that user can track their order in real-time from the restaurant to their doorstep.
+                    </p>
+                    <a href="#" class="more-btn">MORE →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <div class="center-arrow" aria-hidden="true">↓</div>
+  <!-- SERVICES SECTION -->
+<section id="services" class="services-section">
+  <h2 class="services-title">SERVICES</h2>
+
+  <div class="services-grid">
+
+    <!-- CARD 01 — WIDE -->
+    <div class="service-card card1">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">01</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">Responsive Web Design</div>
+      </div>
+    </div>
+
+    <!-- CARD 02 — TALL -->
+    <div class="service-card card2">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">02</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">Frontend Development</div>
+      </div>
+    </div>
+
+    <!-- CARD 03 — SMALL -->
+    <div class="service-card card3">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">03</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">Backend Development</div>
+      </div>
+    </div>
+
+    <!-- CARD 04 — MEDIUM -->
+    <div class="service-card card4">
+      <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">04</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">API Integration</div>
+      </div>
+    </div>
+
+    <!-- CARD 05 — SMALL -->
+    <div class="service-card card5">
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">05</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">Database Management</div>
+      </div>
+    </div>
+
+    <!-- CARD 06 — TALL -->
+    <div class="service-card card6">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" />
+      <div class="overlay">
+        <div class="overlay-top">
+          <div class="num-box">06</div>
+          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+        </div>
+        <div class="overlay-text">Full-Stack App Development</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+  <h2 class="contact-title">CONTACT</h2>
+
+  <div class="contact-wrapper">
+
+    <!-- LEFT SIDE IMAGE -->
+    <div class="contact-img-box">
+      <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980"
+           alt="Contact Image">
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <form id="contactForm" class="contact-form">
+      <h3>Get in Touch</h3>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div class="form-group">
+        <label>Your Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+
+      <button type="submit" class="send-btn">
+        Send Message
+      </button>
+
+      <p id="statusMsg" class="status-msg"></p>
+    </form>
+  </div>
+</section>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
